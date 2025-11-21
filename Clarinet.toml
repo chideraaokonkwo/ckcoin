@@ -1,0 +1,10 @@
+[project]
+name = "ckcoin"
+description = "CKCoin fungible token smart contract"
+authors = ["anthony"]
+telemetry = false
+
+[contracts.ckcoin]
+path = "contracts/ckcoin.clar"
+clarity_version = 2
+epoch = "2.1"
